@@ -1,0 +1,46 @@
+@baseUrl = http://localhost:3000/api/v1
+@requestId = replace-with-created-id
+
+### Health
+GET {{baseUrl}}/health
+
+### Create a client request
+POST {{baseUrl}}/client-requests
+Content-Type: application/json
+
+{
+  "clientName": "Linh Nguyen",
+  "company": "Northwind Retail",
+  "contactEmail": "linh@northwind.example",
+  "summary": "Launch a B2B ordering portal",
+  "businessGoal": "Reduce manual order handling by 40%",
+  "priority": "HIGH",
+  "budgetRange": "USD 25k-50k",
+  "expectedLaunchDate": "2026-09-30"
+}
+
+### List all requests
+GET {{baseUrl}}/client-requests
+
+### List high-priority requests
+GET {{baseUrl}}/client-requests?priority=HIGH
+
+### Qualify a request
+PATCH {{baseUrl}}/client-requests/{{requestId}}/qualify
+Content-Type: application/json
+
+{
+  "owner": "Nina Tran",
+  "discoveryNotes": "Client needs role-based order approval, ERP sync, and phased rollout.",
+  "estimatedValue": 42000
+}
+
+### Move to in progress
+PATCH {{baseUrl}}/client-requests/{{requestId}}/status
+Content-Type: application/json
+
+{
+  "nextStatus": "IN_PROGRESS",
+  "reason": "Discovery completed and delivery squad assigned.",
+  "actor": "Nina Tran"
+}

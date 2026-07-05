@@ -1,0 +1,127 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.12.1
+2 info using node@v26.0.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Asus\Documents\Codex\2026-07-05\c\outputs\client-success-workflow-api\.npmrc
+5 silly config load:file:C:\Users\Asus\.npmrc
+6 silly config load:file:C:\Users\Asus\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm audit
+8 verbose argv "audit" "--omit" "dev" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\Asus\Documents\Codex\2026-07-05\c\outputs\client-success-workflow-api\.npm-cache\_logs\2026-07-05T09_51_36_287Z-
+10 verbose logfile C:\Users\Asus\Documents\Codex\2026-07-05\c\outputs\client-success-workflow-api\.npm-cache\_logs\2026-07-05T09_51_36_287Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2248146944 maxSize:562036736 maxEntrySize:281018368
+13 silly audit bulk request {
+13 silly audit   rxjs: [ '7.8.2' ],
+13 silly audit   semver: [ '7.8.5' ],
+13 silly audit   '@borewit/text-codec': [ '0.2.2' ],
+13 silly audit   ajv: [ '8.18.0' ],
+13 silly audit   'balanced-match': [ '4.0.4' ],
+13 silly audit   'brace-expansion': [ '5.0.7' ],
+13 silly audit   'json-schema-traverse': [ '1.0.0' ],
+13 silly audit   minimatch: [ '10.2.5' ],
+13 silly audit   '@fastify/accept-negotiator': [ '2.0.1' ],
+13 silly audit   '@fastify/ajv-compiler': [ '4.0.5' ],
+13 silly audit   '@fastify/cors': [ '11.2.0' ],
+13 silly audit   'fastify-plugin': [ '5.1.0', '6.0.0' ],
+13 silly audit   '@fastify/error': [ '4.2.0' ],
+13 silly audit   '@fastify/fast-json-stringify-compiler': [ '5.1.0' ],
+13 silly audit   'fast-json-stringify': [ '7.0.0', '6.4.0' ],
+13 silly audit   '@fastify/formbody': [ '8.0.2' ],
+13 silly audit   '@fastify/forwarded': [ '3.0.1' ],
+13 silly audit   '@fastify/merge-json-schemas': [ '0.2.1' ],
+13 silly audit   '@fastify/proxy-addr': [ '5.1.0' ],
+13 silly audit   'ipaddr.js': [ '2.4.0' ],
+13 silly audit   '@fastify/send': [ '4.1.0' ],
+13 silly audit   mime: [ '3.0.0' ],
+13 silly audit   '@fastify/static': [ '9.1.3' ],
+13 silly audit   argparse: [ '2.0.1' ],
+13 silly audit   'js-yaml': [ '4.3.0' ],
+13 silly audit   glob: [ '13.0.6' ],
+13 silly audit   'lru-cache': [ '11.5.1' ],
+13 silly audit   'path-scurry': [ '2.0.2' ],
+13 silly audit   '@lukeed/csprng': [ '1.1.0' ],
+13 silly audit   '@lukeed/ms': [ '2.0.2' ],
+13 silly audit   '@microsoft/tsdoc': [ '0.16.0' ],
+13 silly audit   'ajv-formats': [ '3.0.1' ],
+13 silly audit   '@nestjs/common': [ '11.1.27' ],
+13 silly audit   '@nestjs/core': [ '11.1.27' ],
+13 silly audit   '@nestjs/mapped-types': [ '2.1.1' ],
+13 silly audit   '@nestjs/platform-fastify': [ '11.1.27' ],
+13 silly audit   '@nestjs/swagger': [ '11.4.5' ],
+13 silly audit   '@pinojs/redact': [ '0.4.0' ],
+13 silly audit   '@scarf/scarf': [ '1.4.0' ],
+13 silly audit   '@tokenizer/inflate': [ '0.4.1' ],
+13 silly audit   '@tokenizer/token': [ '0.3.0' ],
+13 silly audit   '@types/validator': [ '13.15.10' ],
+13 silly audit   'abstract-logging': [ '2.0.1' ],
+13 silly audit   'atomic-sleep': [ '1.0.0' ],
+13 silly audit   avvio: [ '9.2.0' ],
+13 silly audit   'class-transformer': [ '0.5.1' ],
+13 silly audit   'class-validator': [ '0.14.4' ],
+13 silly audit   'content-disposition': [ '1.1.0' ],
+13 silly audit   debug: [ '4.4.3' ],
+13 silly audit   depd: [ '2.0.0' ],
+13 silly audit   dequal: [ '2.0.3' ],
+13 silly audit   'escape-html': [ '1.0.3' ],
+13 silly audit   'fast-decode-uri-component': [ '1.0.1' ],
+13 silly audit   'fast-deep-equal': [ '3.1.3' ],
+13 silly audit   'fast-querystring': [ '1.1.2' ],
+13 silly audit   'fast-safe-stringify': [ '2.1.1' ],
+13 silly audit   'fast-uri': [ '3.1.3' ],
+13 silly audit   fastify: [ '5.8.5' ],
+13 silly audit   fastq: [ '1.20.1' ],
+13 silly audit   'file-type': [ '21.3.4' ],
+13 silly audit   'find-my-way': [ '9.6.0' ],
+13 silly audit   'http-errors': [ '2.0.1' ],
+13 silly audit   ieee754: [ '1.2.1' ],
+13 silly audit   inherits: [ '2.0.4' ],
+13 silly audit   iterare: [ '1.2.1' ],
+13 silly audit   'json-schema-ref-resolver': [ '3.0.0' ],
+13 silly audit   'libphonenumber-js': [ '1.13.8' ],
+13 silly audit   'light-my-request': [ '6.6.0' ],
+13 silly audit   cookie: [ '1.1.1' ],
+13 silly audit   'process-warning': [ '4.0.1', '5.0.0' ],
+13 silly audit   'load-esm': [ '1.0.3' ],
+13 silly audit   lodash: [ '4.18.1' ],
+13 silly audit   minipass: [ '7.1.3' ],
+13 silly audit   ms: [ '2.1.3' ],
+13 silly audit   'on-exit-leak-free': [ '2.1.2' ],
+13 silly audit   'path-to-regexp': [ '8.4.2' ],
+13 silly audit   pino: [ '10.3.1' ],
+13 silly audit   'pino-abstract-transport': [ '3.0.0' ],
+13 silly audit   'pino-std-serializers': [ '7.1.0' ],
+13 silly audit   'quick-format-unescaped': [ '4.0.4' ],
+13 silly audit   'real-require': [ '0.2.0', '1.0.0' ],
+13 silly audit   'reflect-metadata': [ '0.2.2' ],
+13 silly audit   'require-from-string': [ '2.0.2' ],
+13 silly audit   ret: [ '0.5.0' ],
+13 silly audit   reusify: [ '1.1.0' ],
+13 silly audit   rfdc: [ '1.4.1' ],
+13 silly audit   'safe-regex2': [ '5.1.1' ],
+13 silly audit   'safe-stable-stringify': [ '2.5.0' ],
+13 silly audit   'secure-json-parse': [ '4.1.0' ],
+13 silly audit   'set-cookie-parser': [ '2.7.2' ],
+13 silly audit   setprototypeof: [ '1.2.0' ],
+13 silly audit   'sonic-boom': [ '4.2.1' ],
+13 silly audit   split2: [ '4.2.0' ],
+13 silly audit   statuses: [ '2.0.2' ],
+13 silly audit   strtok3: [ '10.3.5' ],
+13 silly audit   'swagger-ui-dist': [ '5.32.8' ],
+13 silly audit   'thread-stream': [ '4.2.0' ],
+13 silly audit   'toad-cache': [ '3.7.4' ],
+13 silly audit   toidentifier: [ '1.0.1' ],
+13 silly audit   'token-types': [ '6.1.2' ],
+13 silly audit   tslib: [ '2.8.1' ],
+13 silly audit   uid: [ '2.0.2' ],
+13 silly audit   'uint8array-extras': [ '1.5.0' ],
+13 silly audit   validator: [ '13.15.35' ]
+13 silly audit }
+14 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 683ms
+15 silly audit report {}
+16 verbose cwd C:\Users\Asus\Documents\Codex\2026-07-05\c\outputs\client-success-workflow-api
+17 verbose os Windows_NT 10.0.26200
+18 verbose node v26.0.0
+19 verbose npm  v11.12.1
+20 verbose exit 0
+21 info ok

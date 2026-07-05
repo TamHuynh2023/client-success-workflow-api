@@ -1,0 +1,169 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.12.1
+2 info using node@v26.0.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Asus\Documents\Codex\2026-07-05\c\outputs\client-success-workflow-api\.npmrc
+5 silly config load:file:C:\Users\Asus\.npmrc
+6 silly config load:file:C:\Users\Asus\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm audit
+8 verbose argv "audit" "--omit" "dev" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\Asus\Documents\Codex\2026-07-05\c\outputs\client-success-workflow-api\.npm-cache\_logs\2026-07-05T09_43_09_479Z-
+10 verbose logfile C:\Users\Asus\Documents\Codex\2026-07-05\c\outputs\client-success-workflow-api\.npm-cache\_logs\2026-07-05T09_43_09_479Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2248146944 maxSize:562036736 maxEntrySize:281018368
+13 silly audit bulk request {
+13 silly audit   rxjs: [ '7.8.2' ],
+13 silly audit   '@borewit/text-codec': [ '0.2.2' ],
+13 silly audit   argparse: [ '2.0.1' ],
+13 silly audit   'js-yaml': [ '4.3.0' ],
+13 silly audit   '@lukeed/csprng': [ '1.1.0' ],
+13 silly audit   '@microsoft/tsdoc': [ '0.16.0' ],
+13 silly audit   '@nestjs/common': [ '11.1.27' ],
+13 silly audit   '@nestjs/core': [ '11.1.27' ],
+13 silly audit   '@nestjs/mapped-types': [ '2.1.1' ],
+13 silly audit   '@nestjs/platform-express': [ '11.1.27' ],
+13 silly audit   '@nestjs/swagger': [ '11.4.5' ],
+13 silly audit   '@scarf/scarf': [ '1.4.0' ],
+13 silly audit   '@tokenizer/inflate': [ '0.4.1' ],
+13 silly audit   '@tokenizer/token': [ '0.3.0' ],
+13 silly audit   '@types/validator': [ '13.15.10' ],
+13 silly audit   accepts: [ '2.0.0' ],
+13 silly audit   'append-field': [ '1.0.0' ],
+13 silly audit   'body-parser': [ '2.3.0' ],
+13 silly audit   'content-type': [ '2.0.0', '1.0.5' ],
+13 silly audit   'buffer-from': [ '1.1.2' ],
+13 silly audit   busboy: [ '1.6.0' ],
+13 silly audit   bytes: [ '3.1.2' ],
+13 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+13 silly audit   'call-bound': [ '1.0.4' ],
+13 silly audit   'class-transformer': [ '0.5.1' ],
+13 silly audit   'class-validator': [ '0.14.4' ],
+13 silly audit   'concat-stream': [ '2.0.0' ],
+13 silly audit   'content-disposition': [ '1.1.0' ],
+13 silly audit   cookie: [ '0.7.2' ],
+13 silly audit   'cookie-signature': [ '1.2.2' ],
+13 silly audit   cors: [ '2.8.6' ],
+13 silly audit   debug: [ '4.4.3' ],
+13 silly audit   depd: [ '2.0.0' ],
+13 silly audit   'dunder-proto': [ '1.0.1' ],
+13 silly audit   'ee-first': [ '1.1.1' ],
+13 silly audit   encodeurl: [ '2.0.0' ],
+13 silly audit   'es-define-property': [ '1.0.1' ],
+13 silly audit   'es-errors': [ '1.3.0' ],
+13 silly audit   'es-object-atoms': [ '1.1.2' ],
+13 silly audit   'escape-html': [ '1.0.3' ],
+13 silly audit   etag: [ '1.8.1' ],
+13 silly audit   express: [ '5.2.1' ],
+13 silly audit   'fast-safe-stringify': [ '2.1.1' ],
+13 silly audit   'file-type': [ '21.3.4' ],
+13 silly audit   finalhandler: [ '2.1.1' ],
+13 silly audit   'mime-db': [ '1.54.0', '1.52.0' ],
+13 silly audit   'mime-types': [ '3.0.2', '2.1.35' ],
+13 silly audit   forwarded: [ '0.2.0' ],
+13 silly audit   fresh: [ '2.0.0' ],
+13 silly audit   'function-bind': [ '1.1.2' ],
+13 silly audit   'get-intrinsic': [ '1.3.0' ],
+13 silly audit   'get-proto': [ '1.0.1' ],
+13 silly audit   gopd: [ '1.2.0' ],
+13 silly audit   'has-symbols': [ '1.1.0' ],
+13 silly audit   hasown: [ '2.0.4' ],
+13 silly audit   'http-errors': [ '2.0.1' ],
+13 silly audit   'iconv-lite': [ '0.7.3' ],
+13 silly audit   ieee754: [ '1.2.1' ],
+13 silly audit   inherits: [ '2.0.4' ],
+13 silly audit   'ipaddr.js': [ '1.9.1' ],
+13 silly audit   'is-promise': [ '4.0.0' ],
+13 silly audit   iterare: [ '1.2.1' ],
+13 silly audit   'libphonenumber-js': [ '1.13.8' ],
+13 silly audit   'load-esm': [ '1.0.3' ],
+13 silly audit   lodash: [ '4.18.1' ],
+13 silly audit   'math-intrinsics': [ '1.1.0' ],
+13 silly audit   'media-typer': [ '1.1.0', '0.3.0' ],
+13 silly audit   'merge-descriptors': [ '2.0.0' ],
+13 silly audit   ms: [ '2.1.3' ],
+13 silly audit   multer: [ '2.1.1' ],
+13 silly audit   'type-is': [ '1.6.18', '2.1.0' ],
+13 silly audit   negotiator: [ '1.0.0' ],
+13 silly audit   'object-assign': [ '4.1.1' ],
+13 silly audit   'object-inspect': [ '1.13.4' ],
+13 silly audit   'on-finished': [ '2.4.1' ],
+13 silly audit   once: [ '1.4.0' ],
+13 silly audit   parseurl: [ '1.3.3' ],
+13 silly audit   'path-to-regexp': [ '8.4.2' ],
+13 silly audit   'proxy-addr': [ '2.0.7' ],
+13 silly audit   qs: [ '6.15.3' ],
+13 silly audit   'range-parser': [ '1.3.0' ],
+13 silly audit   'raw-body': [ '3.0.2' ],
+13 silly audit   'readable-stream': [ '3.6.2' ],
+13 silly audit   'reflect-metadata': [ '0.2.2' ],
+13 silly audit   router: [ '2.2.0' ],
+13 silly audit   'safe-buffer': [ '5.2.1' ],
+13 silly audit   'safer-buffer': [ '2.1.2' ],
+13 silly audit   send: [ '1.2.1' ],
+13 silly audit   'serve-static': [ '2.2.1' ],
+13 silly audit   setprototypeof: [ '1.2.0' ],
+13 silly audit   'side-channel': [ '1.1.1' ],
+13 silly audit   'side-channel-list': [ '1.0.1' ],
+13 silly audit   'side-channel-map': [ '1.0.1' ],
+13 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+13 silly audit   statuses: [ '2.0.2' ],
+13 silly audit   streamsearch: [ '1.1.0' ],
+13 silly audit   string_decoder: [ '1.3.0' ],
+13 silly audit   strtok3: [ '10.3.5' ],
+13 silly audit   'swagger-ui-dist': [ '5.32.8' ],
+13 silly audit   toidentifier: [ '1.0.1' ],
+13 silly audit   'token-types': [ '6.1.2' ],
+13 silly audit   tslib: [ '2.8.1' ],
+13 silly audit   typedarray: [ '0.0.6' ],
+13 silly audit   uid: [ '2.0.2' ],
+13 silly audit   'uint8array-extras': [ '1.5.0' ],
+13 silly audit   unpipe: [ '1.0.0' ],
+13 silly audit   'util-deprecate': [ '1.0.2' ],
+13 silly audit   validator: [ '13.15.35' ],
+13 silly audit   vary: [ '1.1.2' ],
+13 silly audit   wrappy: [ '1.0.2' ]
+13 silly audit }
+14 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 1408ms
+15 silly audit report {
+15 silly audit report   multer: [
+15 silly audit report     {
+15 silly audit report       id: 1121089,
+15 silly audit report       url: 'https://github.com/advisories/GHSA-72gw-mp4g-v24j',
+15 silly audit report       title: 'Multer vulnerable to Denial of Service via deeply nested field names',
+15 silly audit report       severity: 'high',
+15 silly audit report       vulnerable_versions: '>=1.0.0 <2.2.0',
+15 silly audit report       cwe: [Array],
+15 silly audit report       cvss: [Object]
+15 silly audit report     },
+15 silly audit report     {
+15 silly audit report       id: 1121091,
+15 silly audit report       url: 'https://github.com/advisories/GHSA-3p4h-7m6x-2hcm',
+15 silly audit report       title: 'Multer vulnerable to Denial of Service via incomplete cleanup of aborted uploads',
+15 silly audit report       severity: 'moderate',
+15 silly audit report       vulnerable_versions: '>=2.0.0-alpha.1 <2.2.0',
+15 silly audit report       cwe: [Array],
+15 silly audit report       cvss: [Object]
+15 silly audit report     }
+15 silly audit report   ]
+15 silly audit report }
+16 silly packumentCache corgi:https://registry.npmjs.org/multer cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/multer 99ms (cache miss)
+18 silly packumentCache corgi:https://registry.npmjs.org/multer set size:undefined disposed:false
+19 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fplatform-express cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/@nestjs%2fplatform-express 265ms (cache miss)
+21 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fplatform-express set size:undefined disposed:false
+22 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fcore cache-miss
+23 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2ftesting cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/@nestjs%2fcore 210ms (cache miss)
+25 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fcore set size:undefined disposed:false
+26 http fetch GET 200 https://registry.npmjs.org/@nestjs%2ftesting 426ms (cache miss)
+27 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2ftesting set size:undefined disposed:false
+28 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fswagger cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/@nestjs%2fswagger 181ms (cache miss)
+30 silly packumentCache corgi:https://registry.npmjs.org/@nestjs%2fswagger set size:undefined disposed:false
+31 verbose cwd C:\Users\Asus\Documents\Codex\2026-07-05\c\outputs\client-success-workflow-api
+32 verbose os Windows_NT 10.0.26200
+33 verbose node v26.0.0
+34 verbose npm  v11.12.1
+35 verbose exit 1
+36 verbose code 1
